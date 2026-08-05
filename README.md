@@ -130,7 +130,7 @@ Update-Database
 ## Clone o projeto
 
 ```bash
-git clone https://github.com/SEU-USUARIO/HospitalCrud.git
+https://github.com/Ryanjlima/HospitalCrud.git
 ```
 
 ---
